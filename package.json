@@ -1,0 +1,26 @@
+{
+  "name": "vm-translator-vitest",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "license": "ISC",
+  "author": "",
+  "main": "VMtranslator.js",
+  "scripts": {
+    "typecheck": "tsc",
+    "build": "npm run typecheck && vite build && echo '{\"type\":\"commonjs\"}' > dist/package.json",
+    "test": "vitest",
+    "test:e2e": "playwright test",
+    "testall": "npm run test && npm run test:e2e",
+    "dev": "tsx watch src/index.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^24.7.2",
+    "memfs": "^4.51.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.7",
+    "vitest": "^4.0.15"
+  }
+}

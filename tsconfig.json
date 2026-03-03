@@ -1,0 +1,35 @@
+{
+  "compilerOptions": {
+    /* Base Options: */
+    "esModuleInterop": true, // make default imports smoother.
+    "skipLibCheck": true,
+    "target": "es2022", // changes which JS features are downleveled and which are left intact. For example, an arrow function () => this will be turned into an equivalent function expression if target is ES5 or lower.
+    "allowJs": true, // Allow JavaScript files to be imported inside your project, instead of just .ts and .tsx files.
+    "resolveJsonModule": true, // Allows importing modules with a .json extension, which is a common practice in node projects.
+    "moduleDetection": "force", // This option forces TypeScript to consider all files as modules. 
+    "isolatedModules": true, // helps ensure compatibility with tools like Vite and SWC.
+    "verbatimModuleSyntax": true, // avoid issues from typescript's module elision such as missing module side-effects.
+    "rootDir": ".",
+    /* Strictness */
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    /* If NOT transpiling with TypeScript: */
+    "module": "preserve",
+    "noEmit": true,
+    /* If your code doesn't run in the DOM: */
+    "lib": [
+      "es2022"
+    ]
+  },
+  "include": [
+    "src",
+    "tests",
+    "__mocks__"
+  ],
+  "exclude": [
+    "node_modules",
+    "dev-files",
+    "project7"
+  ]
+}

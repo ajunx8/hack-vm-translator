@@ -1,0 +1,18 @@
+node_modules
+built
+.vscode
+.DS_Store
+dist
+/dev-files
+/project
+
+# Playwright
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Project
+project/project7/VMTranslator.js
+project/project7.zip
